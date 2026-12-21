@@ -1,0 +1,21 @@
+# Jamais de photos, de clés ni de fichiers de suivi dans le dépôt
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.HEIC
+*.tif
+*.tiff
+*.jsonl
+.env
+*.key
+batch_plan.json
+batch_etat.json
+batch_scores.json
+exclusions.txt
+recadrage/
+retouche/
+retouche_test/
+source/
+__pycache__/
+.DS_Store

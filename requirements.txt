@@ -1,0 +1,5 @@
+opencv-python
+numpy
+pillow
+pillow-heif   # lecture des photos HEIC (iPhone)
+openai        # uniquement pour la retouche IA
